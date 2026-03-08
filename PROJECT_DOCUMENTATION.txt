@@ -1,0 +1,31 @@
+================================================================================
+INSURANCE ANALYTICS CASE STUDY: PROJECT DOCUMENTATION & INSIGHTS
+================================================================================
+
+1. APPROACH & BUSINESS ASSUMPTIONS
+----------------------------------
+* HIGH-PERFORMANCE VECTORIZATION: Processing 1,000,000 rows was optimized using 
+  NumPy and Pandas vectorization (completing in <2 seconds).
+* RELATIONAL LOGIC: Policies and Claims are linked via Vehicle_ID. Accurate 
+  weighted distributions (20/30/40/10) were used for policy tenures.
+* FINANCIAL RECOGNITION: Used Daily Accrual for Earned Premium to reflect 
+  true portfolio performance as of Feb 28, 2026.
+* ASSUMPTIONS: 
+  - Uniform Vehicle Value: INR 100,000 per asset.
+  - Constant Severity: Claim cost fixed at INR 10,000 (10% of value).
+  - Leap Year Logic: 2024 included 366 days for precise daily math.
+  - Linear Earning: Premium earned evenly over the total tenure days.
+
+2. KEY BUSINESS INSIGHTS
+------------------------
+* TENURE PROFITABILITY PARADOX: 3-Year policies show the best inherent profit 
+  profile (Ratio ~1.30), while 1-Year policies show high risk (Ratio ~3.92).
+* FINANCIAL GAP: Portfolio currently shows a high Earned Loss Ratio (~748%) 
+  due to heavy early claims vs. multi-year linear premium recognition.
+* RISK CONCENTRATION: Specific purchase days (7th, 14th, 21st, 28th) show 
+  concentrated liability spikes (30% frequency).
+* FUTURE LIABILITY: Estimated total liability is ~INR 9.51 Billion, requiring 
+  significant capital adequacy for the next 46 months.
+* SEASONALITY: Q1 2024 purchase cohorts show higher volatility than mid-year sales.
+
+================================================================================
